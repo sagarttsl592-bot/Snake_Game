@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    tools:context=".MainActivity">
+
+    <!-- 🎯 Game Info Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="#2D5016">
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Score: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGameStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOT STARTED"
+            android:textColor="#00FF00"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- 🎯 Game View -->
+    <com.example.snakegame.SnakeGameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 🎯 Game Control Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#1A1A1A">
+
+        <!-- 🎯 Game Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="START"
+                android:textSize="16sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnPauseResume"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PAUSE"
+                android:textSize="16sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF9800"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnNewGame"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEW GAME"
+                android:textSize="16sp"
+                android:backgroundTint="#2196F3"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- 🎯 Direction Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Up Button -->
+            <Button
+                android:id="@+id/btnUp"
+                android:layout_width="80dp"
+                android:layout_height="60dp"
+                android:text="↑"
+                android:textSize="20sp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone" />
+
+            <!-- Left/Right Buttons -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnLeft"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:text="←"
+                    android:textSize="20sp"
+                    android:layout_marginEnd="16dp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnDown"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:text="↓"
+                    android:textSize="20sp"
+                    android:layout_marginEnd="16dp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnRight"
+                    android:layout_width="80dp"
+                    android:layout_height="60dp"
+                    android:text="→"
+                    android:textSize="20sp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
